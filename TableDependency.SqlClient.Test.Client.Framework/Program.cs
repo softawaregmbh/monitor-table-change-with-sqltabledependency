@@ -31,8 +31,8 @@ namespace TableDependency.SqlClient.Test.Client.Framework
                 Console.WriteLine("All rights reserved." + Environment.NewLine);
                 Console.WriteLine("**********************************************************************************************");
                 Console.WriteLine("Choose connection string:");
-                Console.WriteLine(" - F4: SQL Server Developer 2008 - (DESKTOP-DFTT9LE\\SQLSERVER2008) user sa");
-                Console.WriteLine(" - F5: SQL Server Developer 2008 - (DESKTOP-DFTT9LE\\SQLSERVER2008) user Test_User");
+                Console.WriteLine(" - F4: SQL Server Docker (localhost,1433) user sa");
+                Console.WriteLine(" - F5: SQL Server Docker (localhost,1433) user Test_User");
                 Console.WriteLine(" - ESC to exit");
                 Console.WriteLine("**********************************************************************************************");
 

@@ -9,7 +9,7 @@
     <AppDesignerFolder>Properties</AppDesignerFolder>
     <RootNamespace>TableDependency.SqlClient.Test</RootNamespace>
     <AssemblyName>TableDependency.SqlClient.Test</AssemblyName>
-    <TargetFrameworkVersion>v4.6.1</TargetFrameworkVersion>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
     <FileAlignment>512</FileAlignment>
     <ProjectTypeGuids>{3AC096D0-A1C2-E12C-1390-A8335801FDAB};{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}</ProjectTypeGuids>
     <VisualStudioVersion Condition="'$(VisualStudioVersion)' == ''">15.0</VisualStudioVersion>
@@ -57,7 +57,9 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="Base\DockerSqlServerManager.cs" />
     <Compile Include="Base\SqlTableDependencyBaseTest.cs" />
+    <Compile Include="Base\TestAssemblyInitialize.cs" />
     <Compile Include="BigIntDecimalAndFloatTypesTest.cs" />
     <Compile Include="BinaryBitCharVarbinaryTypesTest.cs" />
     <Compile Include="CancellationTokenTest.cs" />
@@ -165,6 +167,9 @@
   </ItemGroup>
   <ItemGroup>
     <Content Include="Scripts\CleanUpEndpoints.sql" />
+    <Content Include="Scripts\DockerInit.sql">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
     <Content Include="Scripts\CompatibilityLevel.sql" />
     <Content Include="Scripts\DropMessageTypes.sql" />
     <Content Include="Scripts\Monolog.sql" />

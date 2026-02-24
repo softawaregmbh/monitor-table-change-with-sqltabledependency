@@ -32,8 +32,8 @@ namespace TableDependency.SqlClient.Test.Base
 {
     public abstract class SqlTableDependencyBaseTest
     {
-        protected static readonly string ConnectionStringForTestUser = ConfigurationManager.ConnectionStrings["SqlServer2008 Test_User"].ConnectionString;
-        protected static readonly string ConnectionStringForSa = ConfigurationManager.ConnectionStrings["SQLServer2008 sa"].ConnectionString;
+        protected static readonly string ConnectionStringForTestUser = DockerSqlServerManager.TestUserConnectionString;
+        protected static readonly string ConnectionStringForSa = DockerSqlServerManager.SaConnectionString;
 
         protected bool AreAllDbObjectDisposed(string naming)
         {
